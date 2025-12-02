@@ -20,3 +20,4 @@ acceptance/acceptance.test
 .ignore
 contrib/
 Session.vim
+result*
